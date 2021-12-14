@@ -16,7 +16,7 @@ which is again based on https://github.com/nelsonjchen/droid-dicom-viewer
 - https://www.xnat.org/
 
 ## How to use  
-![그림1](https://user-images.githubusercontent.com/47418925/146016666-c2d2c91f-5a99-4502-afc2-4dd830510bf8.png) 
+![그림1](https://user-images.githubusercontent.com/47418925/146016666-c2d2c91f-5a99-4502-afc2-4dd830510bf8.png =250x250) 
 - There are two sections.  
 - One is to view DICOM files and the other is to search the similar image with your DICOM image.  
 - If you want to view your DICOM files, select the "Diagnose" button.  
