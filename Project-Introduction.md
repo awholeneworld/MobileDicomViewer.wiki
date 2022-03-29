@@ -10,7 +10,7 @@ We tried to establish a system to find similar medical data by querying patient 
 The Dicom viewer runs in an Android environment and sends the Dicom file to PACS as a query.
 The program produced through Python checks the newly sent DICOM query to PACS and compares the DICOM with the pre-learned "Image Retrieval algorithm" to find the most similar DICOM to the six representative organs. The DICOM found is the DICOM stored in the PACS, which is sent to the mobile DICOM viewer to help users learn.
 
-# PART
+# PARTS
 ## mobile dicom viewer
 The application was created in JAVA language through Android Studio.
 You can read and check the dicom file stored on the device through this application.
