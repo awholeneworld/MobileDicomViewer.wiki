@@ -48,3 +48,4 @@ Convolutional structure gives a strong prior on the input signal.
 We use unsupervised manner Because there are not many annotations in medical data, and annotations cost a lot.
 It went through deep clustering and fine tuning processes and explores by comparing six major organs.
 Please check the project below for more information.
+https://github.com/catsaveearth/Deep-Clustering-based-CBMIR/wiki
