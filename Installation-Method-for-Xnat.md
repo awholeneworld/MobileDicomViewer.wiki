@@ -1,4 +1,5 @@
-### 1
+### XNAT
+## Step 1.
 ![image](https://user-images.githubusercontent.com/64694919/160283625-0b54d288-488b-4a49-9521-0d51a63da3e6.png)
 
 https://wiki.xnat.org/documentation/getting-started-with-xnat/running-xnat-in-a-vagrant-virtual-machine
@@ -13,7 +14,7 @@ Install three files in the same location as the photo in the link.
 ***
 
 
-### 2
+## Step 2.
 ![image](https://user-images.githubusercontent.com/64694919/160283823-c5b8b693-d61e-46ec-b47f-72bf7f555343.png)
 Download and decompress the download xnat-variant in option 1.
 Please remember the location of the file or set it to tarot.
@@ -22,7 +23,7 @@ Please remember the location of the file or set it to tarot.
 ***
 
 
-### 3
+## Step 3.
 Run Git Bash.
 Then, use the cd command to child "xnatdev-xnat-vagrant" inside the file in step 2.
 at that position
@@ -37,7 +38,7 @@ When the option comes out, select Y or the desired option and install it.
 ***
 
 
-### 4
+### Step 4.
 ![image](https://user-images.githubusercontent.com/64694919/160284037-6b9542b9-7ab1-49a7-9d0e-7bd22d040812.png)
 ![image](https://user-images.githubusercontent.com/64694919/160284052-79dcdbfa-7a7d-41a7-8abf-f50dc5369bc8.png)
 
@@ -49,6 +50,6 @@ ID and PW are admin.
 ***
 
 
-### tip
+### Tip.
 ![image](https://user-images.githubusercontent.com/64694919/160284089-766d0ba9-d620-4cdf-8d7b-afd52605d908.png)
 use save when terminating
