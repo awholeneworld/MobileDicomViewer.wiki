@@ -1,4 +1,4 @@
-어떻게 하면 괜찮을지 잘 모르겠네요~ -awholeneworld
+
 # 1. Project Introduction
 ## Concept
 ### inspiration
