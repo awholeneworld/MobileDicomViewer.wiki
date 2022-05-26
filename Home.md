@@ -13,7 +13,7 @@ The Dicom viewer runs in an Android environment and sends the Dicom file to PACS
 The program produced through Python checks the newly sent DICOM query to PACS and compares the DICOM with the pre-learned "Image Retrieval algorithm" to find the most similar DICOM to the six representative organs. The DICOM found is the DICOM stored in the PACS, which is sent to the mobile DICOM viewer to help users learn.
 
 ## PARTS
-## Image Retrieval algorithm
+### Image Retrieval algorithm
 We used Content-based Medical Image Retrieval.
 
 We compared Euclidean simplicity to Cosine simplicity and adopted Cosine simplicity.
